@@ -1,0 +1,7 @@
+✅ Item added to cart
+✅ Cart page loaded with 1 item
+✅ Proceeded to checkout
+✅ Shipping info filled
+✅ Purchase completed
+🎉 Order placed successfully!
+🎉 FULL END-TO-END PURCHASE FLOW PASSED!

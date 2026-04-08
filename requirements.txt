@@ -1,0 +1,3 @@
+pages/          → Page Object classes
+tests/          → Test files (UI + API)
+reports/        → Test reports

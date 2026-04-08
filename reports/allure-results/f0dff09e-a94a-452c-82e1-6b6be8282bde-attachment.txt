@@ -1,0 +1,1 @@
+✅ API Create Post test passed (Status 201 Created)
